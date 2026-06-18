@@ -917,8 +917,13 @@ elif page == "Influencer Analytics":
     with c4:
         sample = df.dropna(subset=['influencer_score','roi_percent']).sample(min(500,len(df)),random_state=42)
         fig = px.scatter(sample, x='influencer_score', y='roi_percent', color='platform',
-                         color_discrete_sequence=PALETTE, title="Influencer Score vs ROI",
-                         trendline='ols', opacity=0.6)
+                 color_discrete_sequence=PALETTE, title="Influencer Score vs ROI",
+                 opacity=0.6)
+        z = np.polyfit(sample['influencer_score'], sample['roi_percent'], 1)
+        p = np.poly1d(z)
+        xs = np.linspace(sample['influencer_score'].min(), sample['influencer_score'].max(), 100)
+        fig.add_scatter(x=xs, y=p(xs), mode='lines', name='Trend',
+                line=dict(color='#1A1A2E', width=2, dash='dash'))
         fig.update_layout(plot_bgcolor='white', paper_bgcolor='white', height=380, margin=dict(t=40,b=10,l=0,r=0), font=dict(family='Inter'))
         st.plotly_chart(fig, use_container_width=True)
 
