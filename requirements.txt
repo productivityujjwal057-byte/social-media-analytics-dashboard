@@ -1,0 +1,15 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+plotly
+nltk
+textblob
+vaderSentiment
+scikit-learn
+sqlalchemy
+psycopg2-binary
+flask
+streamlit
+python-dotenv

@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#FF6B9D"
+backgroundColor = "#F5F4F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A1A2E"
+font = "sans serif"
+
+[ui]
+hideSidebarNav = false
+
+[runner]
+fastReruns = true

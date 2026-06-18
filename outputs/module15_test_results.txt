@@ -1,0 +1,33 @@
+=======================================================
+  Social Media Analytics - Test & Validation Report
+  Generated: 2026-06-16 11:47:56
+=======================================================
+
+TEST 1 - Data Quality
+  Total rows       : 7,801
+  Duplicate IDs    : 0
+  Missing eng rate : 1
+  Negative likes   : 0
+
+TEST 2 - Engagement Calculation
+  Match within +-5%: 82.4%
+  Status           : PASS
+
+TEST 3 - Sentiment Consistency
+  Accuracy         : 90.28%
+  Status           : PASS
+
+TEST 4 - ML Model (Random Forest)
+  MAE              : 1.984
+  R2 Score         : 0.925
+  CV R2 (5-fold)   : 0.93 +/- 0.004
+  Status           : PASS
+
+TEST 5 - KPI Reliability
+  Avg Engagement   : 20.19%
+  Avg ROI          : 139.32%
+  Platforms        : 6
+  Influencers      : 15
+  Date range (days): 1095
+
+=======================================================
