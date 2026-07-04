@@ -194,6 +194,26 @@ streamlit run app.py
 
 ---
 
+## Import Xquik or TweetClaw Exports
+
+Use `xquik_import.py` to turn reviewed Xquik or TweetClaw post exports into the
+raw CSV expected by the analytics pipeline.
+
+```bash
+python xquik_import.py exports/xquik-posts.jsonl
+python main.py
+streamlit run dashboard/app.py
+```
+
+The converter accepts CSV, JSON, JSONL, and NDJSON exports, then writes
+`data/social_media_data.csv` with the fields used by the cleaning, analytics,
+SQL, and dashboard modules.
+
+TweetClaw is available from the Xquik GitHub organization:
+https://github.com/Xquik-dev/tweetclaw
+
+---
+
 ## 📈 Expected Outcomes
 
 * Content Performance Reports
